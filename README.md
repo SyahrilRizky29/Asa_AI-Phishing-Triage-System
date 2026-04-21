@@ -1,4 +1,4 @@
-# Asa Phishing Triage System (Tugas 6 - NF Academy)
+# Asa Phishing Triage System
 ---
 Sistem deteksi dan manajemen ancaman phising otomatis berbasis AI menggunakan **n8n** dan model **Llama 3.3 (Groq)**.
 
